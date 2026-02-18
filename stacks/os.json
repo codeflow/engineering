@@ -1,0 +1,617 @@
+{
+    "stack": "os",
+    "topics": [
+        {
+            "topic": "Fundamentos de Sistemas Operacionais",
+            "description": "Conceitos fundamentais, história, tipos e funções básicas de sistemas operacionais",
+            "subtopics": [
+                {
+                    "topic": "Introdução e Conceitos Básicos",
+                    "description": "O que é um sistema operacional, funções principais, interface entre hardware e software, abstrações"
+                },
+                {
+                    "topic": "História e Evolução",
+                    "description": "Evolução dos SOs, batch systems, time-sharing, sistemas multiprogramados, SOs modernos"
+                },
+                {
+                    "topic": "Tipos de Sistemas Operacionais",
+                    "description": "SOs monolíticos, microkernel, exokernel, híbridos, SOs de tempo real, embarcados, distribuídos"
+                },
+                {
+                    "topic": "Arquitetura de Sistemas Operacionais",
+                    "description": "Kernel space vs user space, system calls, bibliotecas, drivers, camadas do SO"
+                }
+            ]
+        },
+        {
+            "topic": "Gerenciamento de Processos",
+            "description": "Criação, execução, sincronização e comunicação entre processos",
+            "subtopics": [
+                {
+                    "topic": "Conceitos de Processos",
+                    "description": "Processo vs thread, processo vs programa, PCB (Process Control Block), estados de processo"
+                },
+                {
+                    "topic": "Estados e Ciclo de Vida",
+                    "description": "Estados: new, ready, running, waiting, terminated, transições de estado, state diagrams"
+                },
+                {
+                    "topic": "Scheduling (Escalonamento)",
+                    "description": "CPU scheduling, algoritmos: FCFS, SJF, Priority, Round-Robin, MLFQ, scheduling preemptivo vs não-preemptivo"
+                },
+                {
+                    "topic": "Context Switch",
+                    "description": "Troca de contexto, overhead, salvar/restaurar estado, switching entre processos e threads"
+                },
+                {
+                    "topic": "Criação e Terminação de Processos",
+                    "description": "Fork, exec, wait, exit, criação de processos, hierarquia de processos, processo zombie, orphan"
+                },
+                {
+                    "topic": "Comunicação entre Processos (IPC)",
+                    "description": "Pipes, FIFOs, message queues, shared memory, semáforos, signals, sockets"
+                },
+                {
+                    "topic": "Sincronização de Processos",
+                    "description": "Race conditions, critical sections, mutual exclusion, deadlock, starvation, algoritmos de sincronização"
+                }
+            ]
+        },
+        {
+            "topic": "Threads e Concorrência",
+            "description": "Threads, threading models, concorrência e paralelismo",
+            "subtopics": [
+                {
+                    "topic": "Conceitos de Threads",
+                    "description": "Thread vs processo, user-level threads, kernel-level threads, thread ID, thread-local storage"
+                },
+                {
+                    "topic": "Threading Models",
+                    "description": "1:1 model, N:1 model, M:N model, hybrid model, vantagens e desvantagens"
+                },
+                {
+                    "topic": "Criação e Gerenciamento de Threads",
+                    "description": "pthreads, thread creation, join, detach, cancel, thread synchronization, mutex, condition variables"
+                },
+                {
+                    "topic": "Concorrência e Paralelismo",
+                    "description": "Concurrency vs parallelism, data parallelism, task parallelism, Amdahl's law"
+                },
+                {
+                    "topic": "Race Conditions e Thread Safety",
+                    "description": "Race conditions, thread-safe code, atomic operations, locks, lock-free programming"
+                }
+            ]
+        },
+        {
+            "topic": "Gerenciamento de Memória",
+            "description": "Alocação, paginação, segmentação e virtualização de memória",
+            "subtopics": [
+                {
+                    "topic": "Conceitos Básicos de Memória",
+                    "description": "Memória física vs virtual, endereços físicos vs lógicos, MMU (Memory Management Unit), hierarquia de memória"
+                },
+                {
+                    "topic": "Alocação de Memória",
+                    "description": "Contiguous allocation, non-contiguous allocation, first-fit, best-fit, worst-fit, fragmentation"
+                },
+                {
+                    "topic": "Paginação (Paging)",
+                    "description": "Paging concept, page tables, page frames, page size, page table entries, TLB (Translation Lookaside Buffer)"
+                },
+                {
+                    "topic": "Segmentação (Segmentation)",
+                    "description": "Segmentation concept, segment tables, segment registers, paged segmentation, segmented paging"
+                },
+                {
+                    "topic": "Memória Virtual",
+                    "description": "Virtual memory concept, demand paging, page replacement algorithms (FIFO, LRU, Optimal, Clock)"
+                },
+                {
+                    "topic": "Page Faults",
+                    "description": "Page fault handling, page fault types, page replacement policies, thrashing, working set"
+                },
+                {
+                    "topic": "Memory Protection",
+                    "description": "Memory protection, access control bits, read-only pages, copy-on-write, memory permissions"
+                }
+            ]
+        },
+        {
+            "topic": "Sistema de Arquivos",
+            "description": "Estrutura, implementação e gerenciamento de sistemas de arquivos",
+            "subtopics": [
+                {
+                    "topic": "Conceitos de Sistema de Arquivos",
+                    "description": "File abstraction, diretórios, inodes, metadata, file operations (open, read, write, close)"
+                },
+                {
+                    "topic": "Estrutura de Arquivos",
+                    "description": "File types, file attributes, file structure, file naming, paths, mount points"
+                },
+                {
+                    "topic": "Implementação de Sistemas de Arquivos",
+                    "description": "Allocation methods (contiguous, linked, indexed), free space management, disk scheduling algorithms"
+                },
+                {
+                    "topic": "Sistemas de Arquivos Específicos",
+                    "description": "FAT, NTFS, ext2/ext3/ext4, XFS, ZFS, Btrfs, APFS, características e comparações"
+                },
+                {
+                    "topic": "Diretórios e Hierarquia",
+                    "description": "Directory structure, directory operations, tree structure, path resolution, hard links, symbolic links"
+                },
+                {
+                    "topic": "Journaling",
+                    "description": "Journaling file systems, write-ahead logging, metadata journaling, full journaling, performance impact"
+                },
+                {
+                    "topic": "RAID e Storage",
+                    "description": "RAID levels, disk striping, mirroring, parity, software vs hardware RAID, storage virtualization"
+                }
+            ]
+        },
+        {
+            "topic": "I/O Management",
+            "description": "Gerenciamento de entrada e saída, dispositivos e drivers",
+            "subtopics": [
+                {
+                    "topic": "Conceitos de I/O",
+                    "description": "I/O devices, device controllers, device drivers, I/O ports, memory-mapped I/O, DMA (Direct Memory Access)"
+                },
+                {
+                    "topic": "Tipos de Dispositivos",
+                    "description": "Block devices, character devices, network devices, device files, special files (/dev)"
+                },
+                {
+                    "topic": "Device Drivers",
+                    "description": "Device driver architecture, kernel modules, driver registration, device interface, hotplug"
+                },
+                {
+                    "topic": "Disk Scheduling",
+                    "description": "Disk I/O scheduling, FCFS, SSTF, SCAN, C-SCAN, LOOK, C-LOOK, elevator algorithm"
+                },
+                {
+                    "topic": "Buffering e Caching",
+                    "description": "I/O buffering, disk caching, buffer cache, page cache, read-ahead, write-back, write-through"
+                },
+                {
+                    "topic": "Spooling",
+                    "description": "SPOOL (Simultaneous Peripheral Operations On-Line), print spooling, job scheduling"
+                }
+            ]
+        },
+        {
+            "topic": "Deadlocks",
+            "description": "Detecção, prevenção, evitar e recuperação de deadlocks",
+            "subtopics": [
+                {
+                    "topic": "Conceitos de Deadlock",
+                    "description": "O que é deadlock, condições necessárias (mutual exclusion, hold and wait, no preemption, circular wait)"
+                },
+                {
+                    "topic": "Modelagem de Deadlock",
+                    "description": "Resource allocation graph, wait-for graph, cycle detection, deadlock characterization"
+                },
+                {
+                    "topic": "Prevenção de Deadlock",
+                    "description": "Eliminar condições necessárias, mutual exclusion, hold and wait, no preemption, circular wait"
+                },
+                {
+                    "topic": "Evitar Deadlock",
+                    "description": "Safe state, unsafe state, Banker's algorithm, resource allocation algorithms"
+                },
+                {
+                    "topic": "Detecção de Deadlock",
+                    "description": "Deadlock detection algorithms, cycle detection, recovery from deadlock, process termination"
+                }
+            ]
+        },
+        {
+            "topic": "Segurança em Sistemas Operacionais",
+            "description": "Autenticação, autorização, proteção e segurança",
+            "subtopics": [
+                {
+                    "topic": "Conceitos de Segurança",
+                    "description": "Confidentiality, integrity, availability (CIA), threats, vulnerabilities, attacks, security policies"
+                },
+                {
+                    "topic": "Autenticação",
+                    "description": "User authentication, passwords, biometrics, two-factor authentication, authentication protocols"
+                },
+                {
+                    "topic": "Autorização e Controle de Acesso",
+                    "description": "Access control, DAC (Discretionary Access Control), MAC (Mandatory Access Control), RBAC, capabilities"
+                },
+                {
+                    "topic": "Proteção",
+                    "description": "Memory protection, CPU protection, I/O protection, dual-mode operation, privileged instructions"
+                },
+                {
+                    "topic": "Sistema de Permissões",
+                    "description": "File permissions, ownership, user/group permissions, ACLs, umask, chmod, chown"
+                },
+                {
+                    "topic": "Malware e Proteção",
+                    "description": "Virus, worms, trojans, rootkits, antivirus, intrusion detection, firewalls"
+                }
+            ]
+        },
+        {
+            "topic": "Linux",
+            "description": "Sistema operacional Linux, kernel, distribuições e ferramentas",
+            "subtopics": [
+                {
+                    "topic": "História e Arquitetura do Linux",
+                    "description": "História do Linux, kernel Linux, arquitetura monolítica, kernel modules, GPL license"
+                },
+                {
+                    "topic": "Kernel Linux",
+                    "description": "Kernel space, system calls, kernel modules, device drivers, kernel compilation, kernel parameters"
+                },
+                {
+                    "topic": "Distribuições Linux",
+                    "description": "Ubuntu, Debian, Red Hat, CentOS, Fedora, Arch, SUSE, características e diferenças"
+                },
+                {
+                    "topic": "Sistema de Arquivos Linux",
+                    "description": "ext4, XFS, Btrfs, ZFS, FHS (Filesystem Hierarchy Standard), /proc, /sys, /dev"
+                },
+                {
+                    "topic": "Process Management no Linux",
+                    "description": "Process creation (fork, exec, clone), signals, process hierarchy, init system, systemd"
+                },
+                {
+                    "topic": "Gerenciamento de Pacotes",
+                    "description": "apt, yum, dnf, pacman, dpkg, rpm, package managers, repositories"
+                },
+                {
+                    "topic": "Systemd",
+                    "description": "Systemd architecture, units, services, targets, timers, journald, logging"
+                },
+                {
+                    "topic": "Containers e Virtualização",
+                    "description": "LXC, Docker, Podman, KVM, QEMU, virtualization on Linux"
+                }
+            ]
+        },
+        {
+            "topic": "Windows",
+            "description": "Sistema operacional Microsoft Windows",
+            "subtopics": [
+                {
+                    "topic": "Arquitetura do Windows",
+                    "description": "Kernel architecture, user mode vs kernel mode, NT kernel, HAL, executive services"
+                },
+                {
+                    "topic": "Sistema de Arquivos Windows",
+                    "description": "NTFS, FAT32, ReFS, file permissions, ACLs, EFS (Encrypting File System)"
+                },
+                {
+                    "topic": "Process Management no Windows",
+                    "description": "Process creation, threads, job objects, process hierarchy, Windows Services"
+                },
+                {
+                    "topic": "Registry",
+                    "description": "Windows Registry, registry hives, registry keys, registry editing, configuration"
+                },
+                {
+                    "topic": "Windows Services",
+                    "description": "Service architecture, service control manager, service installation, service management"
+                },
+                {
+                    "topic": "PowerShell",
+                    "description": "PowerShell scripting, cmdlets, Windows management via PowerShell"
+                },
+                {
+                    "topic": "WSL (Windows Subsystem for Linux)",
+                    "description": "WSL architecture, WSL2, Linux integration, file system access"
+                }
+            ]
+        },
+        {
+            "topic": "macOS e Unix",
+            "description": "macOS, BSD e sistemas Unix-like",
+            "subtopics": [
+                {
+                    "topic": "Unix e BSD",
+                    "description": "Unix history, BSD variants, Unix philosophy, POSIX compliance, Unix commands"
+                },
+                {
+                    "topic": "macOS Architecture",
+                    "description": "Darwin kernel, XNU kernel, Mach microkernel, BSD layer, macOS architecture"
+                },
+                {
+                    "topic": "APFS (Apple File System)",
+                    "description": "APFS features, snapshots, cloning, encryption, space sharing, file system structure"
+                },
+                {
+                    "topic": "macOS Process Management",
+                    "description": "Process creation, launchd, daemons, agents, process management on macOS"
+                },
+                {
+                    "topic": "Unix Shell e Command Line",
+                    "description": "bash, zsh, shell scripting, Unix commands, pipes, redirection, command chaining"
+                }
+            ]
+        },
+        {
+            "topic": "Sistemas Operacionais Embarcados",
+            "description": "SOs para sistemas embarcados e IoT",
+            "subtopics": [
+                {
+                    "topic": "Conceitos de Sistemas Embarcados",
+                    "description": "Embedded systems, real-time constraints, resource constraints, embedded OS requirements"
+                },
+                {
+                    "topic": "Real-Time Operating Systems (RTOS)",
+                    "description": "RTOS concepts, hard real-time, soft real-time, scheduling in RTOS, deterministic behavior"
+                },
+                {
+                    "topic": "FreeRTOS",
+                    "description": "FreeRTOS architecture, tasks, queues, semaphores, timers, FreeRTOS features"
+                },
+                {
+                    "topic": "Embedded Linux",
+                    "description": "Embedded Linux, Buildroot, Yocto Project, custom kernel for embedded, device tree"
+                },
+                {
+                    "topic": "IoT Operating Systems",
+                    "description": "Contiki, TinyOS, RIOT OS, Zephyr, operating systems for IoT devices"
+                }
+            ]
+        },
+        {
+            "topic": "Virtualização",
+            "description": "Virtualização de sistemas operacionais e hypervisors",
+            "subtopics": [
+                {
+                    "topic": "Conceitos de Virtualização",
+                    "description": "Virtualization concepts, hypervisor, VMM (Virtual Machine Monitor), host vs guest"
+                },
+                {
+                    "topic": "Tipos de Virtualização",
+                    "description": "Full virtualization, para-virtualization, hardware-assisted virtualization, containerization"
+                },
+                {
+                    "topic": "Hypervisors",
+                    "description": "Type 1 hypervisor (bare-metal), Type 2 hypervisor (hosted), KVM, Xen, VMware, Hyper-V"
+                },
+                {
+                    "topic": "Containers",
+                    "description": "Container concepts, namespace isolation, cgroups, container orchestration, Docker, Kubernetes"
+                },
+                {
+                    "topic": "Virtualização em Cloud",
+                    "description": "Cloud virtualization, VM instances, container services, serverless, multi-tenancy"
+                }
+            ]
+        },
+        {
+            "topic": "Sistemas Distribuídos",
+            "description": "Sistemas operacionais distribuídos e clusters",
+            "subtopics": [
+                {
+                    "topic": "Conceitos de Sistemas Distribuídos",
+                    "description": "Distributed systems, network transparency, distributed file systems, distributed coordination"
+                },
+                {
+                    "topic": "Distributed File Systems",
+                    "description": "NFS, AFS, GFS, HDFS, Ceph, distributed file system architecture, consistency models"
+                },
+                {
+                    "topic": "Clustering",
+                    "description": "Cluster computing, high availability clusters, load balancing clusters, failover"
+                },
+                {
+                    "topic": "Distributed Coordination",
+                    "description": "Consensus algorithms, leader election, distributed locks, distributed transactions"
+                },
+                {
+                    "topic": "Cloud Operating Systems",
+                    "description": "Cloud OS concepts, distributed resource management, cloud-native OS features"
+                }
+            ]
+        },
+        {
+            "topic": "Performance e Otimização",
+            "description": "Otimização e tuning de sistemas operacionais",
+            "subtopics": [
+                {
+                    "topic": "Performance Metrics",
+                    "description": "CPU utilization, throughput, latency, response time, turnaround time, waiting time"
+                },
+                {
+                    "topic": "Profiling e Monitoring",
+                    "description": "System profiling, CPU profiling, memory profiling, I/O profiling, performance monitoring tools"
+                },
+                {
+                    "topic": "Kernel Tuning",
+                    "description": "Kernel parameters, sysctl, /proc, /sys, kernel optimization, performance tuning"
+                },
+                {
+                    "topic": "I/O Optimization",
+                    "description": "I/O scheduler tuning, disk I/O optimization, network I/O optimization, async I/O"
+                },
+                {
+                    "topic": "Memory Optimization",
+                    "description": "Memory tuning, swap optimization, cache optimization, memory pressure management"
+                },
+                {
+                    "topic": "CPU Optimization",
+                    "description": "CPU affinity, process priority, CPU governors, frequency scaling, power management"
+                }
+            ]
+        },
+        {
+            "topic": "System Calls e APIs",
+            "description": "System calls, POSIX APIs e interfaces do sistema operacional",
+            "subtopics": [
+                {
+                    "topic": "System Calls",
+                    "description": "System call interface, system call implementation, system call overhead, system call categories"
+                },
+                {
+                    "topic": "POSIX API",
+                    "description": "POSIX compliance, POSIX functions, portable code, POSIX standards, API design"
+                },
+                {
+                    "topic": "File I/O System Calls",
+                    "description": "open, read, write, close, lseek, ioctl, file descriptor, file operations"
+                },
+                {
+                    "topic": "Process System Calls",
+                    "description": "fork, exec, wait, exit, getpid, getppid, process control system calls"
+                },
+                {
+                    "topic": "IPC System Calls",
+                    "description": "pipe, mkfifo, shmget, msgget, semop, IPC mechanisms, synchronization system calls"
+                },
+                {
+                    "topic": "Network System Calls",
+                    "description": "socket, bind, listen, accept, connect, send, recv, network programming"
+                }
+            ]
+        },
+        {
+            "topic": "Boot Process",
+            "description": "Processo de inicialização e boot de sistemas operacionais",
+            "subtopics": [
+                {
+                    "topic": "Boot Sequence",
+                    "description": "Boot process steps, BIOS/UEFI, bootloader, kernel loading, init system"
+                },
+                {
+                    "topic": "Bootloaders",
+                    "description": "GRUB, systemd-boot, bootloader configuration, multi-boot, boot menu"
+                },
+                {
+                    "topic": "Init Systems",
+                    "description": "System V init, systemd, Upstart, init process, runlevels, targets, service startup"
+                },
+                {
+                    "topic": "Kernel Initialization",
+                    "description": "Kernel boot process, kernel initialization, device detection, service startup"
+                },
+                {
+                    "topic": "Recovery e Rescue Mode",
+                    "description": "Recovery mode, rescue mode, single-user mode, emergency mode, system recovery"
+                }
+            ]
+        },
+        {
+            "topic": "Device Management",
+            "description": "Gerenciamento de dispositivos e hardware",
+            "subtopics": [
+                {
+                    "topic": "Device Detection",
+                    "description": "Hardware detection, device enumeration, plug and play, hotplug, udev (Linux)"
+                },
+                {
+                    "topic": "Device Drivers",
+                    "description": "Driver architecture, kernel modules, driver loading, driver development, device interfaces"
+                },
+                {
+                    "topic": "Device Files",
+                    "description": "/dev directory, device nodes, block devices, character devices, major/minor numbers"
+                },
+                {
+                    "topic": "USB e Peripheral Management",
+                    "description": "USB subsystem, USB drivers, peripheral device management, device permissions"
+                },
+                {
+                    "topic": "Power Management",
+                    "description": "ACPI, power states, suspend, hibernate, CPU frequency scaling, power policies"
+                }
+            ]
+        },
+        {
+            "topic": "Networking no Sistema Operacional",
+            "description": "Stack de rede, sockets e gerenciamento de rede no SO",
+            "subtopics": [
+                {
+                    "topic": "Network Stack",
+                    "description": "Network stack layers, TCP/IP implementation, network protocols, socket interface"
+                },
+                {
+                    "topic": "Socket Interface",
+                    "description": "Socket API, socket types, TCP sockets, UDP sockets, Unix domain sockets"
+                },
+                {
+                    "topic": "Network Device Management",
+                    "description": "Network interfaces, interface configuration, routing, firewall, network namespaces"
+                },
+                {
+                    "topic": "Network Performance",
+                    "description": "Network tuning, TCP tuning, buffer sizes, network I/O optimization"
+                }
+            ]
+        },
+        {
+            "topic": "Multi-core e Multiprocessamento",
+            "description": "Sistemas multiprocessador e multi-core",
+            "subtopics": [
+                {
+                    "topic": "Multiprocessor Systems",
+                    "description": "SMP (Symmetric Multiprocessing), NUMA, multi-core processors, cache coherence"
+                },
+                {
+                    "topic": "Scheduling em Multiprocessadores",
+                    "description": "Multi-processor scheduling, load balancing, processor affinity, migration"
+                },
+                {
+                    "topic": "Synchronization em Multiprocessadores",
+                    "description": "Spinlocks, mutexes, barriers, lock-free algorithms, memory barriers, cache coherency"
+                },
+                {
+                    "topic": "NUMA",
+                    "description": "NUMA architecture, NUMA-aware scheduling, memory locality, NUMA policies"
+                }
+            ]
+        },
+        {
+            "topic": "Fault Tolerance",
+            "description": "Tolerância a falhas e recuperação em sistemas operacionais",
+            "subtopics": [
+                {
+                    "topic": "Conceitos de Fault Tolerance",
+                    "description": "Fault tolerance, error detection, error recovery, redundancy, checkpointing"
+                },
+                {
+                    "topic": "Error Detection",
+                    "description": "Error detection mechanisms, checksums, error codes, exception handling"
+                },
+                {
+                    "topic": "Recovery Mechanisms",
+                    "description": "Checkpoint/restart, log-based recovery, journaling, transaction logging"
+                },
+                {
+                    "topic": "High Availability",
+                    "description": "HA systems, failover, redundancy, clustering, replication"
+                }
+            ]
+        },
+        {
+            "topic": "Capabilities e Resource Limits",
+            "description": "Capabilities do Linux, cgroups e limites de recursos",
+            "subtopics": [
+                {
+                    "topic": "Linux Capabilities",
+                    "description": "POSIX capabilities, capability sets, capability-based security, dropping privileges"
+                },
+                {
+                    "topic": "cgroups (Control Groups)",
+                    "description": "cgroups v1, cgroups v2, resource limits, CPU, memory, I/O limits, namespace isolation"
+                },
+                {
+                    "topic": "Resource Limits",
+                    "description": "ulimit, rlimit, process limits, file descriptors, memory limits, CPU limits"
+                },
+                {
+                    "topic": "Namespaces",
+                    "description": "Linux namespaces, PID namespace, network namespace, mount namespace, user namespace"
+                }
+            ]
+        }
+    ]
+}
